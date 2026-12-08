@@ -102,7 +102,7 @@ def ctf_reconstruction_worker(processed_file,
 
 
 def main():
-    #preprocess()
+    preprocess()
     batch_size_recon = 100
     fresnel_numbers = [[1.6667e-3], [8.3333e-4], [4.83333e-4], [2.66667e-4]]
     pad_size = [50, 50]

@@ -13,3 +13,5 @@ python/plots/
 *.pyc
 *.png
 *.tif
+.agents/
+.codex/
